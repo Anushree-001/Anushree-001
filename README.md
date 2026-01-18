@@ -2,12 +2,6 @@
 <h3 align="center">Final Year Computer Engineering Student</h3>
 <h3 align="center"> • DSA (Java) • Web Development • Problem Solving </h3>
 
-<p align="center">
-  <a href="YOUR_PORTFOLIO_LINK">🌐 Portfolio</a> •
-  <a href="YOUR_LINKEDIN_LINK">💼 LinkedIn</a> •
-  <a href="mailto:your.email@gmail.com">📧 Email</a>
-</p>
-
 ---
 
 ## 👋 About Me
@@ -33,7 +27,6 @@
 - DBMS (SQL)
 -Software Development Lifecycle Models
   
-
 ---
 
 ## 📂 Featured Projects
@@ -52,8 +45,6 @@
 - Responsive design and clean UI
 
 ---
-
-
 
 ---
 
