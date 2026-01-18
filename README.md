@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm A S 👋</h1>
+<h1 align="center">Hi, I'm Anushree 👋</h1>
 <h3 align="center">Final Year Computer Engineering Student</h3>
 <h3 align="center">DSA (Java) • Backend Fundamentals • Problem Solving</h3>
 
@@ -23,7 +23,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,git,mysql" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,git,mysql" />
 </p>
 
 ### Core Skills
@@ -60,7 +60,7 @@
 ## 📫 Contact
 
 - 📧 Email:anushreesinha2003@gmail.com
-- 💼 LinkedIn:
+- 💼 LinkedIn:www.linkedin.com/in/anushree-sinha-242059314
 - 🌐 Portfolio:https://github.com/Anushree-001/Portfolio
 
 ---
