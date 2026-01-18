@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Anushree 👋</h1>
 <h3 align="center">Final Year Computer Engineering Student</h3>
-<h3 align="center">DSA (Java) • Backend Fundamentals • Problem Solving</h3>
+<h3 align="center"> • DSA (Java) • Web Development • Problem Solving </h3>
 
 <p align="center">
   <a href="YOUR_PORTFOLIO_LINK">🌐 Portfolio</a> •
